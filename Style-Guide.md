@@ -1,10 +1,22 @@
-# Style Guide
-
 ## Naming
 
 ## Formatting
 
 ## File Layout
+
+### Classes
+
+|Class|
+|-|
+|Type definition|
+|Init function|
+|Constructors|
+|Public methods|
+|Private methods|
+|Public functions|
+|Private functions|
+|Class-level fields|
+|Constants|
 
 ## Patterns
 
