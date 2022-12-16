@@ -29,6 +29,8 @@
 
 * Use `Create`, `Get`, `Delete`, and `Update` for database-related names, for the rest use `Add`, `Get`, `Remove`, and `Modify`.
 
+* Use REST naming [guidelines](https://restfulapi.net/resource-naming/) for HTTP endpoints
+
 ## Formatting
 
 ## File Layout
