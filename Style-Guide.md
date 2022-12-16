@@ -1,8 +1,39 @@
 ## Naming
 
+* Use descriptive variable names where possible, the only exception is small local scopes like helpers etc.:
+```go
+❌ s := GetSomething()
+
+✔️ something := GetSomething()
+```
+
+* You _MAY_ use `result` as a variable name for a function output value
+
+* You _MUST_ use plurals for collections
+```go
+❌ result := GetDocuments()
+
+❌ document := GetDocuments()
+
+✔️ results := GetDocuments()
+
+✔️ documents := GetDocuments()
+```
+
+* You _MUST_ use verbs in function names
+```go
+❌ func Something()
+
+✔️ func DoSomething()
+```
+
+* Use `Create`, `Get`, `Delete`, and `Update` for database-related names, for the rest use `Add`, `Get`, `Remove`, and `Modify`.
+
 ## Formatting
 
 ## File Layout
+
+* You _MUST_ place one type pre a file.
 
 ### Classes
 
@@ -20,9 +51,11 @@
 
 ## Patterns
 
+* Always specify a collection size at initialization where possible
+
 * Place calculation results before a method state for _Try patterns_:
 ```go
-❌ func TryGet(variableName string) (bool, string) {}
+❌ func TryGet(variableName string) (bool, string)
 
-✔️ func TryGet(variableName string) (string, bool) {}
+✔️ func TryGet(variableName string) (string, bool)
 ```
