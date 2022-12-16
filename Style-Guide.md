@@ -1,5 +1,13 @@
 ## Naming
 
+### General
+
+* Use `Create`, `Get`, `Delete`, and `Update` for database-related names, for the rest use `Add`, `Get`, `Remove`, and `Modify`
+
+* Use REST naming [guidelines](https://restfulapi.net/resource-naming/) for HTTP endpoints
+
+### Variables 
+
 * Use descriptive variable names where possible, the only exception is small local scopes like helpers etc.:
 ```go
 ❌ s := GetSomething()
@@ -20,6 +28,8 @@
 ✔️ documents := GetDocuments()
 ```
 
+### Functions
+
 * You _MUST_ use verbs in function names
 ```go
 ❌ func Something()
@@ -27,15 +37,17 @@
 ✔️ func DoSomething()
 ```
 
-* Use `Create`, `Get`, `Delete`, and `Update` for database-related names, for the rest use `Add`, `Get`, `Remove`, and `Modify`.
+### Classes
 
-* Use REST naming [guidelines](https://restfulapi.net/resource-naming/) for HTTP endpoints
+* Use `Service` as a postfix for general classes if there is no special conditions
 
 ## Formatting
 
 ## File Layout
 
-* You _MUST_ place one type pre a file.
+* You _MUST_ place one type pre a file
+
+* Place functions alphabetically within their scopes
 
 ### Classes
 
