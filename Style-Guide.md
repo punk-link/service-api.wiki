@@ -41,6 +41,40 @@
 
 * Use `Service` as a postfix for general classes if there is no special conditions
 
+### Packages
+
+* You _must_ use full qualification for general cases for imports:
+```go
+package artists
+
+imports (
+❌   tokenModels "main/models/platforms/spotify/tokens"
+✔️   tokenSpotifyPlatformModels "main/models/platforms/spotify/tokens"
+)
+```
+
+* You _may_ omit full qualification for sole package entries like `enums`, `converters`, `data`, etc.:
+```go
+package artists
+
+imports (
+    "main/data" // ✔️
+
+    "main/models/platforms/spotify/tokens" // ❌
+    spotifyPlatformModels "main/models/platforms/spotify/"
+)
+```
+
+* You _may_ use simplified qualification for nested packages:
+```go
+package spotify // main/models/platforms/spotify
+
+imports (
+❌   "main/models/artists"
+✔️   "main/models/platforms/spotify/tokens"
+)
+```
+
 ## Formatting
 
 ## File Layout
