@@ -4,6 +4,13 @@
 
 * Use `Create`, `Get`, `Delete`, and `Update` for database-related names, for the rest use `Add`, `Get`, `Remove`, and `Modify`
 
+* Use `One` postfix for returning of sole entities:
+```go
+entities := Get()
+
+entity := GetOne(id)
+```
+
 * Use REST naming [guidelines](https://restfulapi.net/resource-naming/) for HTTP endpoints
 
 ### Variables 
